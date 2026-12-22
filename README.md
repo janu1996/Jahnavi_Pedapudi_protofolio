@@ -41,7 +41,7 @@ The portfolio features a clean, modern, and editorial-inspired design with light
 - **Recruitment Management System & Travel Explorer** – React-based web application projects.
 
 ## Live Portfolio
-
+https://janu1996.github.io/Jahnavi_Pedapudi_protofolio/
 
 
 ## Connect With Me
